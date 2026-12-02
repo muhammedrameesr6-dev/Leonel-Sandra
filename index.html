@@ -1174,7 +1174,7 @@ body.pdf-capturing .hero-overlay,body.pdf-capturing #main{transition:none!import
   </div>
 
   <div class="foot-card-row">
-    <a id="cardDownloadBtn" class="no-pdf" href="wedding-card.jpg?v=20270115c"
+    <a id="cardDownloadBtn" class="no-pdf" href="wedding-card.jpg?v=20270115d"
        download="Leonel-and-Sandra-Wedding-Card.jpg" onclick="cardDownloadHint()"
        target="_blank" rel="noopener">&#8595; Save the Wedding Card</a>
   </div>
@@ -2093,7 +2093,7 @@ async function downloadInvitePDF() {
       var im = new Image();
       im.onload = function(){ res(im); };
       im.onerror = function(){ rej(new Error("Failed to load wedding-card.jpg")); };
-      im.src = "wedding-card.jpg?v=20270115c";
+      im.src = "wedding-card.jpg?v=20270115d";
     });
     var canvas = document.createElement("canvas");
     canvas.width = img.naturalWidth;
